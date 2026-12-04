@@ -64,3 +64,11 @@ Em breve, apresentações individuais dos principais projetos, com demonstraçõ
 **Desenvolvendo, aprendendo e evoluindo desde 2022.** 🚀
 
 </div>
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/DiogoReisDev/DiogoReisDev/output/snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</div>
